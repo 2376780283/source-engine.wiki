@@ -62,7 +62,7 @@
 ## 专用服务器  
 - 在项目配置阶段添加 `-d` 参数即可。  
 
-## <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" width="40"> Android（在 Linux 上)
+## <img src="https://developer.android.com/images/logos/android-ndk.png" width="40"> Android（在 Linux 上)
 ### 准备工作  
 - 从 [这里](https://github.com/android/ndk/wiki/Unsupported-Downloads) 下载并解压 Android NDK r10e。  
 - 从 [CLANG 11](https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/clang+llvm-11.1.0-x86_64-linux-gnu-ubuntu-16.04.tar.xz) 或 [LLVM 仓库](https://apt.llvm.org) 下载并解压 CLANG 11（适用于 APT 系列发行版）。  
