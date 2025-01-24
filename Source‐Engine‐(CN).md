@@ -22,7 +22,7 @@
 - 安装依赖后，运行 `./autogen.sh && ./configure --enable-custom-modes && make -j$(nproc) && sudo make install`。  
 - 完成后可以继续构建引擎。  
 
-### Arch Linux 及基于 Arch 的发行版  
+### <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Archlinux-icon-crystal-64.svg" width="40"> Arch Linux 及基于 Arch 的发行版  
 #### 必要依赖  
 - 安装以下包：`git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus`。  
 - 对于 32 位支持，安装：`lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`。  
