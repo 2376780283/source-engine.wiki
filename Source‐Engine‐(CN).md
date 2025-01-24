@@ -34,7 +34,7 @@
 - 构建只能在 PowerShell 中运行。  
 - 遵循 [通用构建说明](https://github.com/2376780283/source-engine-mod-gamepadui/wiki/Source‐Engine‐(CN)#通用构建说明适用于所有操作系统)。  
 
-## macOS  
+## <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" width="40"> macOS  
 #### 准备工作  
 - 从 App Store 安装 Xcode。  
 - 使用 `xcode-select --install` 命令安装 Xcode 构建工具。  
