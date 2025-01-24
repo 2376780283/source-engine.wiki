@@ -26,13 +26,13 @@
 #### 必要依赖  
 - 安装以下包：`git python gcc gcc-multilib sdl2 freetype2 fontconfig zlib bzip2 libjpeg libpng curl openal opus`。  
 - 对于 32 位支持，安装：`lib32-gcc-libs lib32-sdl2 lib32-freetype2 lib32-fontconfig lib32-zlib lib32-bzip2 lib32-libjpeg lib32-libpng lib32-curl lib32-openal lib32-opus`。  
-- 遵循 [通用构建说明](https://github.com/nillerusr/source-engine/wiki/Source-Engine-(EN)#common-build-instructions-for-all-os)。  
+- 遵循 [通用构建说明](https://github.com/2376780283/source-engine-mod-gamepadui/wiki/Source‐Engine‐(CN)#通用构建说明适用于所有操作系统)。  
 
 ## Windows  
 - 从 Visual Studio Installer 安装 MSVC 15.9 和 Windows SDK。或者直接安装完整版本的 Visual Studio 2017，使用其自带的 MSVC 15.9。  
 - 安装 [Python 3](https://python.org/downloads) 并添加到 Path。  
 - 构建只能在 PowerShell 中运行。  
-- 遵循 [通用构建说明](https://github.com/nillerusr/source-engine/wiki/Source-Engine-(EN)#common-build-instructions-for-all-os)。  
+- 遵循 [通用构建说明](https://github.com/2376780283/source-engine-mod-gamepadui/wiki/Source‐Engine‐(CN)#通用构建说明适用于所有操作系统)。  
 
 ## macOS  
 #### 准备工作  
@@ -43,14 +43,14 @@
 #### 必要依赖  
 - 使用以下命令安装依赖：  
   `brew install sdl2 freetype2 fontconfig pkg-config opus libpng libedit`  
-- 遵循 [通用构建说明](https://github.com/nillerusr/source-engine/wiki/Source-Engine-(EN)#common-build-instructions-for-all-os)。  
+- 遵循 [通用构建说明](https://github.com/2376780283/source-engine-mod-gamepadui/wiki/Source‐Engine‐(CN)#通用构建说明适用于所有操作系统)。  
 
 ## BSD  
 ### FreeBSD  
 #### 必要依赖  
 - 使用以下命令安装依赖：  
   `pkg ins python sdl2 freetype2 fontconfig curl pkgconf openal-soft jpeg-turbo png`  
-- 遵循 [通用构建说明](https://github.com/nillerusr/source-engine/wiki/Source-Engine-(EN)#common-build-instructions-for-all-os)。  
+- 遵循 [通用构建说明](https://github.com/2376780283/source-engine-mod-gamepadui/wiki/Source‐Engine‐(CN)#通用构建说明适用于所有操作系统)。  
 
 # 通用构建说明（适用于所有操作系统）  
 - 使用 WAF 构建系统，需要安装 Python，推荐使用 Python 3。  
