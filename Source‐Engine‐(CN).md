@@ -62,7 +62,7 @@
 ## 专用服务器  
 - 在项目配置阶段添加 `-d` 参数即可。  
 
-## Android（在 Linux 上）  
+## Android（在 Linux 上）  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" width="40">
 ### 准备工作  
 - 从 [这里](https://github.com/android/ndk/wiki/Unsupported-Downloads) 下载并解压 Android NDK r10e。  
 - 从 [CLANG 11](https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/clang+llvm-11.1.0-x86_64-linux-gnu-ubuntu-16.04.tar.xz) 或 [LLVM 仓库](https://apt.llvm.org) 下载并解压 CLANG 11（适用于 APT 系列发行版）。  
@@ -72,5 +72,3 @@
   `export PATH="/usr/lib/llvm-11/bin:$PATH"`（如果使用 llvm.sh 脚本）。  
 - 在 WAF 参数中添加 `--togles --android=armeabi-v7a-hard,host,21`。`armeabi-v7a-hard` 可替换为 `aarch64` 以构建 arm64 版本，但需要添加 `-8` 或 `--64bits` 参数。  
 
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" alt="示例图片" width="400">
