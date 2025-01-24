@@ -73,6 +73,4 @@
 - 在 WAF 参数中添加 `--togles --android=armeabi-v7a-hard,host,21`。`armeabi-v7a-hard` 可替换为 `aarch64` 以构建 arm64 版本，但需要添加 `-8` 或 `--64bits` 参数。  
 
 
-[![GitHub Logo](https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png)](https://github.com)
-
-
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="示例图片" width="400">
