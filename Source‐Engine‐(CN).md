@@ -2,7 +2,7 @@
 
 # 构建说明：  
 ## Linux:  
-### Ubuntu 18.04 (bionic) / Debian 10 (buster)  
+### <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo-ubuntu_cof-orange-hex.svg" width="40"> Ubuntu 18.04 (bionic) / Debian 10 (buster)  
 #### 准备工作  
 - 安装 `git` 并使用 `git clone --recursive --depth 1` 命令克隆此仓库。其中 `--recursive` 参数用于在克隆时初始化并更新子模块，`--depth 1` 参数用于仅克隆分支的最新提交。  
 - 使用 `dpkg --add-architecture i386` 命令向 dpkg 添加 `i386` 架构。  
