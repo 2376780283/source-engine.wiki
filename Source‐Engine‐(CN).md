@@ -71,5 +71,5 @@
   `export ANDROID_NDK_HOME="路径/到/NDK/android-ndk-r10e"`  
   `export PATH="路径/到/CLANG/bin:$PATH"` 或  
   `export PATH="/usr/lib/llvm-11/bin:$PATH"`（如果使用 llvm.sh 脚本）。  
-- 在 WAF 参数中添加 `--togles --android=armeabi-v7a-hard,host,21`。`armeabi-v7a-hard` 可替换为 `aarch64` 以构建 arm64 版本，但需要添加 `-8` 或 `--64bits` 参数。  
+- 在 WAF 参数中添加 `--togles --android=aarch64,llvm,29`。`armeabi-v7a-hard` 可替换为 `aarch64` 以构建 arm64 版本，但需要添加 `-8` 或 `--64bits` 参数。  
 </div>
